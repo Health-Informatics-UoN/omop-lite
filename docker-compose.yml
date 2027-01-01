@@ -28,7 +28,7 @@ x-postgres-common: &postgres-common
 services:
   postgres:
     <<: *postgres-common
-    image: postgres:18
+    image: postgres:19
     profiles: [postgres]
 
   pgvector:
